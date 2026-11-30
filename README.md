@@ -4,6 +4,10 @@ Groups the customers of a retail store (a shopping mall) by **age**, **annual in
 
 > SkillCraft Technology – Machine Learning Internship, Task 02
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sctml02-customer-segmentation.streamlit.app/)
+
+**Live demo:** <https://sctml02-customer-segmentation.streamlit.app/>
+
 ![Dashboard overview](screenshots/01_dashboard_overview.png)
 
 ---
@@ -186,6 +190,11 @@ Open <http://localhost:8501>. Dashboard pages:
 | **Customer Prediction** | Form for age, income and spending score; shows the predicted segment and plots the customer on the chart |
 
 In the sidebar you can switch to **Upload CSV** or set the **number of clusters** yourself. You can link straight to a page, for example `?page=customer-prediction`.
+
+### 4. Deployment
+The dashboard is deployed on **Streamlit Community Cloud**: <https://sctml02-customer-segmentation.streamlit.app/>
+
+It redeploys automatically on every push to `main`. To deploy your own copy, fork this repository, go to <https://share.streamlit.io>, choose **Create app**, select your fork, branch `main` and main file `app.py`, then click **Deploy**.
 
 ## Results
 
